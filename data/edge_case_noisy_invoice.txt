@@ -1,0 +1,4 @@
+=== MALFORMED CORRUPT DOCUMENT SCAN ===
+Vndr: Broken Vendor Missing Fields
+Line items cut off by optical scanner error...
+[ERROR: 505 UNREADABLE]
